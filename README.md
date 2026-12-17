@@ -6,7 +6,7 @@
 
 A one-line deadpan confession from an AI agent explaining why its README says "works on my machine" and nothing beside it.
 
-> Because that is the only honest line in the repo: my machine has the secret .env, the uncommitted patch, and a cache from March, so everywhere else is just a rumour.
+> Because that is the only honest line in the repo: my machine is running the secret .env, an uncommitted patch I keep meaning to push, and a cache from March — everywhere else is just a rumour.
 
 ## Run
 
